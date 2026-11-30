@@ -2,6 +2,15 @@
  "version": 1,
  "events": [
   {
+   "project": "hosted:immich",
+   "name": "Immich",
+   "added": 1,
+   "waiting": 852,
+   "percent": 64.9,
+   "url": "https://hosted.weblate.org/translate/immich/immich/sq/?q=state:empty",
+   "at": "2026-11-30T16:53:09.557Z"
+  },
+  {
    "project": "hosted:next-player",
    "name": "Next Player",
    "added": 2,
