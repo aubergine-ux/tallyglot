@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-03T04:59:30.520Z",
+ "generatedAt": "2026-12-04T05:56:39.205Z",
  "language": {
   "code": "sq",
   "name": "Albanian"
@@ -11,7 +11,7 @@
    "platform": "weblate",
    "url": "https://hosted.weblate.org",
    "fingerprint": "[\"https://hosted.weblate.org\",\"sq\",[\"aubergine-ux\"],[]]",
-   "updatedAt": "2026-12-03T04:59:30.520Z",
+   "updatedAt": "2026-12-04T05:56:39.205Z",
    "entries": [
     {
      "id": "hosted:accrescent/glossary",
@@ -48,7 +48,7 @@
      "webUrl": "https://hosted.weblate.org/projects/accrescent/glossary/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/accrescent/glossary/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:adventurelog/web-app",
@@ -85,7 +85,7 @@
      "webUrl": "https://hosted.weblate.org/projects/adventurelog/web-app/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/adventurelog/web-app/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:aurora-store/aurorastore-translations",
@@ -122,7 +122,7 @@
      "webUrl": "https://hosted.weblate.org/projects/aurora-store/aurorastore-translations/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/aurora-store/aurorastore-translations/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:f-droid/f-droid",
@@ -159,7 +159,7 @@
      "webUrl": "https://hosted.weblate.org/projects/f-droid/f-droid/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/f-droid/f-droid/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:grit/strings",
@@ -196,7 +196,7 @@
      "webUrl": "https://hosted.weblate.org/projects/grit/strings/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/grit/strings/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:immich/immich",
@@ -217,23 +217,23 @@
       "code": "sq",
       "name": "Albanian"
      },
-     "total": 2428,
+     "total": 2434,
      "translated": 1574,
      "fuzzy": 3,
-     "untranslated": 851,
-     "translatedPercent": 64.8,
+     "untranslated": 857,
+     "translatedPercent": 64.6,
      "review": false,
      "approved": null,
      "approvedPercent": null,
      "failing": 1,
      "suggestions": 0,
      "comments": 0,
-     "lastChange": "2026-12-02T10:49:11.412Z",
+     "lastChange": "2026-12-03T14:17:05.421Z",
      "lastContribution": "2026-08-30T02:41:59.527Z",
      "webUrl": "https://hosted.weblate.org/projects/immich/immich/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/immich/immich/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:mona/mona-app",
@@ -254,23 +254,23 @@
       "code": "sq",
       "name": "Albanian"
      },
-     "total": 308,
+     "total": 327,
      "translated": 288,
      "fuzzy": 0,
-     "untranslated": 20,
-     "translatedPercent": 93.5,
+     "untranslated": 39,
+     "translatedPercent": 88,
      "review": false,
      "approved": null,
      "approvedPercent": null,
      "failing": 1,
      "suggestions": 0,
      "comments": 0,
-     "lastChange": "2026-12-02T10:52:55.917Z",
+     "lastChange": "2026-12-03T16:53:25.466Z",
      "lastContribution": "2026-09-22T12:41:50.426Z",
      "webUrl": "https://hosted.weblate.org/projects/mona/mona-app/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/mona/mona-app/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:next-player/android-strings-core",
@@ -307,7 +307,7 @@
      "webUrl": "https://hosted.weblate.org/projects/next-player/android-strings-core/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/next-player/android-strings-core/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:pfa/notes%252Fnotes-android-app",
@@ -344,7 +344,7 @@
      "webUrl": "https://hosted.weblate.org/projects/pfa/notes/notes-android-app/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/pfa/notes/notes-android-app/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:prismlauncher/launcher",
@@ -365,23 +365,23 @@
       "code": "sq",
       "name": "Albanian"
      },
-     "total": 2422,
+     "total": 2425,
      "translated": 2191,
      "fuzzy": 23,
-     "untranslated": 208,
-     "translatedPercent": 90.4,
+     "untranslated": 211,
+     "translatedPercent": 90.3,
      "review": false,
      "approved": null,
      "approvedPercent": null,
      "failing": 49,
      "suggestions": 21,
      "comments": 0,
-     "lastChange": "2026-12-02T14:53:32.702Z",
+     "lastChange": "2026-12-03T19:19:47.401Z",
      "lastContribution": "2026-08-01T12:14:23.021Z",
      "webUrl": "https://hosted.weblate.org/projects/prismlauncher/launcher/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/prismlauncher/launcher/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:readyou/android-strings",
@@ -418,7 +418,7 @@
      "webUrl": "https://hosted.weblate.org/projects/readyou/android-strings/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/readyou/android-strings/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:seal/glossary",
@@ -455,7 +455,7 @@
      "webUrl": "https://hosted.weblate.org/projects/seal/glossary/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/seal/glossary/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:seal/strings",
@@ -492,7 +492,7 @@
      "webUrl": "https://hosted.weblate.org/projects/seal/strings/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/seal/strings/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     },
     {
      "id": "hosted:trale/localizations",
@@ -514,29 +514,29 @@
       "name": "Albanian"
      },
      "total": 275,
-     "translated": 263,
-     "fuzzy": 0,
+     "translated": 261,
+     "fuzzy": 2,
      "untranslated": 12,
-     "translatedPercent": 95.6,
+     "translatedPercent": 94.9,
      "review": false,
      "approved": null,
      "approvedPercent": null,
      "failing": 0,
      "suggestions": 0,
      "comments": 0,
-     "lastChange": "2026-11-21T22:25:00.592Z",
+     "lastChange": "2026-12-03T08:28:56.807Z",
      "lastContribution": "2026-09-22T12:42:51.769Z",
      "webUrl": "https://hosted.weblate.org/projects/trale/localizations/sq/",
      "translateUrl": "https://hosted.weblate.org/translate/trale/localizations/sq/",
      "pinned": false,
-     "fetchedAt": "2026-12-03T04:59:30.520Z"
+     "fetchedAt": "2026-12-04T05:56:39.205Z"
     }
    ],
    "known": {
     "users": {
      "aubergine-ux": {
       "before": null,
-      "since": "2026-12-03T04:59:30.520Z"
+      "since": "2026-12-04T05:56:39.205Z"
      }
     },
     "translations": {

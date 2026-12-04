@@ -4,7 +4,28 @@
   <title>Tallyglot: new Albanian strings</title>
   <link>https://aubergine-ux.github.io/tallyglot/</link>
   <description>New strings to translate in the projects tracked by Tallyglot.</description>
-  <lastBuildDate>Thu, 03 Dec 2026 04:59:30 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 05:56:39 GMT</lastBuildDate>
+  <item>
+   <title>Mona: 19 new strings (39 strings waiting, 88% translated)</title>
+   <link>https://hosted.weblate.org/translate/mona/mona-app/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:mona@2026-12-04T05:56:39.205Z</guid>
+   <pubDate>Fri, 04 Dec 2026 05:56:39 GMT</pubDate>
+   <description>19 new strings to translate in Mona.</description>
+  </item>
+  <item>
+   <title>Immich: 6 new strings (860 strings waiting, 64.6% translated)</title>
+   <link>https://hosted.weblate.org/translate/immich/immich/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:immich@2026-12-04T05:56:39.205Z</guid>
+   <pubDate>Fri, 04 Dec 2026 05:56:39 GMT</pubDate>
+   <description>6 new strings to translate in Immich.</description>
+  </item>
+  <item>
+   <title>Prism Launcher: 3 new strings (234 strings waiting, 90.3% translated)</title>
+   <link>https://hosted.weblate.org/translate/prismlauncher/launcher/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:prismlauncher@2026-12-04T05:56:39.205Z</guid>
+   <pubDate>Fri, 04 Dec 2026 05:56:39 GMT</pubDate>
+   <description>3 new strings to translate in Prism Launcher.</description>
+  </item>
   <item>
    <title>Prism Launcher: 3 new strings (231 strings waiting, 90.4% translated)</title>
    <link>https://hosted.weblate.org/translate/prismlauncher/launcher/sq/?q=state:empty</link>
