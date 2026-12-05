@@ -2,6 +2,24 @@
  "version": 1,
  "events": [
   {
+   "project": "hosted:next-player",
+   "name": "Next Player",
+   "added": 34,
+   "waiting": 136,
+   "percent": 76,
+   "url": "https://hosted.weblate.org/translate/next-player/android-strings-core/sq/?q=state:empty",
+   "at": "2026-12-05T14:20:12.166Z"
+  },
+  {
+   "project": "hosted:immich",
+   "name": "Immich",
+   "added": 25,
+   "waiting": 885,
+   "percent": 64,
+   "url": "https://hosted.weblate.org/translate/immich/immich/sq/?q=state:empty",
+   "at": "2026-12-05T14:20:12.166Z"
+  },
+  {
    "project": "hosted:mona",
    "name": "Mona",
    "added": 19,
