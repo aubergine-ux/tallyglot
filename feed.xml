@@ -4,7 +4,14 @@
   <title>Tallyglot: new Albanian strings</title>
   <link>https://aubergine-ux.github.io/tallyglot/</link>
   <description>New strings to translate in the projects tracked by Tallyglot.</description>
-  <lastBuildDate>Wed, 09 Dec 2026 18:56:25 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 20:51:39 GMT</lastBuildDate>
+  <item>
+   <title>trale: 3 new strings (18 strings waiting, 93.5% translated)</title>
+   <link>https://hosted.weblate.org/translate/trale/localizations/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:trale@2026-12-10T20:51:39.193Z</guid>
+   <pubDate>Thu, 10 Dec 2026 20:51:39 GMT</pubDate>
+   <description>3 new strings to translate in trale.</description>
+  </item>
   <item>
    <title>Prism Launcher: 7 new strings (261 strings waiting, 89.3% translated)</title>
    <link>https://hosted.weblate.org/translate/prismlauncher/launcher/sq/?q=state:empty</link>
