@@ -4,7 +4,35 @@
   <title>Tallyglot: new Albanian strings</title>
   <link>https://aubergine-ux.github.io/tallyglot/</link>
   <description>New strings to translate in the projects tracked by Tallyglot.</description>
-  <lastBuildDate>Thu, 10 Dec 2026 20:51:39 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 21:56:29 GMT</lastBuildDate>
+  <item>
+   <title>trale: 4 new strings (22 strings waiting, 92.2% translated)</title>
+   <link>https://hosted.weblate.org/translate/trale/localizations/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:trale@2026-12-11T21:56:29.496Z</guid>
+   <pubDate>Fri, 11 Dec 2026 21:56:29 GMT</pubDate>
+   <description>4 new strings to translate in trale.</description>
+  </item>
+  <item>
+   <title>Grit: 2 new strings (19 strings waiting, 81.9% translated)</title>
+   <link>https://hosted.weblate.org/translate/grit/strings/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:grit@2026-12-11T21:56:29.496Z</guid>
+   <pubDate>Fri, 11 Dec 2026 21:56:29 GMT</pubDate>
+   <description>2 new strings to translate in Grit.</description>
+  </item>
+  <item>
+   <title>Mona: 2 new strings (41 strings waiting, 87.5% translated)</title>
+   <link>https://hosted.weblate.org/translate/mona/mona-app/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:mona@2026-12-11T21:56:29.496Z</guid>
+   <pubDate>Fri, 11 Dec 2026 21:56:29 GMT</pubDate>
+   <description>2 new strings to translate in Mona.</description>
+  </item>
+  <item>
+   <title>Prism Launcher: 1 new string (262 strings waiting, 89.3% translated)</title>
+   <link>https://hosted.weblate.org/translate/prismlauncher/launcher/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:prismlauncher@2026-12-11T21:56:29.496Z</guid>
+   <pubDate>Fri, 11 Dec 2026 21:56:29 GMT</pubDate>
+   <description>1 new string to translate in Prism Launcher.</description>
+  </item>
   <item>
    <title>trale: 3 new strings (18 strings waiting, 93.5% translated)</title>
    <link>https://hosted.weblate.org/translate/trale/localizations/sq/?q=state:empty</link>

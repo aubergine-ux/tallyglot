@@ -4,6 +4,42 @@
   {
    "project": "hosted:trale",
    "name": "trale",
+   "added": 4,
+   "waiting": 22,
+   "percent": 92.2,
+   "url": "https://hosted.weblate.org/translate/trale/localizations/sq/?q=state:empty",
+   "at": "2026-12-11T21:56:29.496Z"
+  },
+  {
+   "project": "hosted:grit",
+   "name": "Grit",
+   "added": 2,
+   "waiting": 19,
+   "percent": 81.9,
+   "url": "https://hosted.weblate.org/translate/grit/strings/sq/?q=state:empty",
+   "at": "2026-12-11T21:56:29.496Z"
+  },
+  {
+   "project": "hosted:mona",
+   "name": "Mona",
+   "added": 2,
+   "waiting": 41,
+   "percent": 87.5,
+   "url": "https://hosted.weblate.org/translate/mona/mona-app/sq/?q=state:empty",
+   "at": "2026-12-11T21:56:29.496Z"
+  },
+  {
+   "project": "hosted:prismlauncher",
+   "name": "Prism Launcher",
+   "added": 1,
+   "waiting": 262,
+   "percent": 89.3,
+   "url": "https://hosted.weblate.org/translate/prismlauncher/launcher/sq/?q=state:empty",
+   "at": "2026-12-11T21:56:29.496Z"
+  },
+  {
+   "project": "hosted:trale",
+   "name": "trale",
    "added": 3,
    "waiting": 18,
    "percent": 93.5,
