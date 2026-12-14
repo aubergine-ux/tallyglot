@@ -4,6 +4,15 @@
   {
    "project": "hosted:trale",
    "name": "trale",
+   "added": 5,
+   "waiting": 27,
+   "percent": 90.6,
+   "url": "https://hosted.weblate.org/translate/trale/localizations/sq/?q=state:empty",
+   "at": "2026-12-14T22:34:33.872Z"
+  },
+  {
+   "project": "hosted:trale",
+   "name": "trale",
    "added": 4,
    "waiting": 22,
    "percent": 92.2,
