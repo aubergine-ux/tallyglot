@@ -2,6 +2,24 @@
  "version": 1,
  "events": [
   {
+   "project": "hosted:prismlauncher",
+   "name": "Prism Launcher",
+   "added": 10,
+   "waiting": 272,
+   "percent": 88.9,
+   "url": "https://hosted.weblate.org/translate/prismlauncher/launcher/sq/?q=state:empty",
+   "at": "2026-12-16T01:08:09.258Z"
+  },
+  {
+   "project": "hosted:next-player",
+   "name": "Next Player",
+   "added": 2,
+   "waiting": 138,
+   "percent": 75.7,
+   "url": "https://hosted.weblate.org/translate/next-player/android-strings-core/sq/?q=state:empty",
+   "at": "2026-12-16T01:08:09.258Z"
+  },
+  {
    "project": "hosted:trale",
    "name": "trale",
    "added": 5,
