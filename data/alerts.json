@@ -4,6 +4,15 @@
   {
    "project": "hosted:next-player",
    "name": "Next Player",
+   "added": 2,
+   "waiting": 141,
+   "percent": 75.4,
+   "url": "https://hosted.weblate.org/translate/next-player/android-strings-core/sq/?q=state:empty",
+   "at": "2026-12-24T12:25:32.802Z"
+  },
+  {
+   "project": "hosted:next-player",
+   "name": "Next Player",
    "added": 1,
    "waiting": 139,
    "percent": 75.6,
