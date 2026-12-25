@@ -4,7 +4,21 @@
   <title>Tallyglot: new Albanian strings</title>
   <link>https://aubergine-ux.github.io/tallyglot/</link>
   <description>New strings to translate in the projects tracked by Tallyglot.</description>
-  <lastBuildDate>Thu, 24 Dec 2026 12:25:32 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 12:10:56 GMT</lastBuildDate>
+  <item>
+   <title>Aurora Store: 80 new strings (80 strings waiting, 90.8% translated)</title>
+   <link>https://hosted.weblate.org/translate/aurora-store/aurorastore-translations/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:aurora-store@2026-12-25T12:10:56.886Z</guid>
+   <pubDate>Fri, 25 Dec 2026 12:10:56 GMT</pubDate>
+   <description>80 new strings to translate in Aurora Store.</description>
+  </item>
+  <item>
+   <title>Next Player: 38 new strings (179 strings waiting, 70.7% translated)</title>
+   <link>https://hosted.weblate.org/translate/next-player/android-strings-core/sq/?q=state:empty</link>
+   <guid isPermaLink="false">hosted:next-player@2026-12-25T12:10:56.886Z</guid>
+   <pubDate>Fri, 25 Dec 2026 12:10:56 GMT</pubDate>
+   <description>38 new strings to translate in Next Player.</description>
+  </item>
   <item>
    <title>Next Player: 2 new strings (141 strings waiting, 75.4% translated)</title>
    <link>https://hosted.weblate.org/translate/next-player/android-strings-core/sq/?q=state:empty</link>
