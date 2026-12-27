@@ -2,6 +2,24 @@
  "version": 1,
  "events": [
   {
+   "project": "hosted:adventurelog",
+   "name": "AdventureLog",
+   "added": 50,
+   "waiting": 1511,
+   "percent": 36,
+   "url": "https://hosted.weblate.org/translate/adventurelog/web-app/sq/?q=state:empty",
+   "at": "2026-12-27T11:46:42.250Z"
+  },
+  {
+   "project": "hosted:aurora-store",
+   "name": "Aurora Store",
+   "added": 1,
+   "waiting": 81,
+   "percent": 90.7,
+   "url": "https://hosted.weblate.org/translate/aurora-store/aurorastore-translations/sq/?q=state:empty",
+   "at": "2026-12-27T11:46:42.250Z"
+  },
+  {
    "project": "hosted:aurora-store",
    "name": "Aurora Store",
    "added": 80,
