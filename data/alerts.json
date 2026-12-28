@@ -2,6 +2,15 @@
  "version": 1,
  "events": [
   {
+   "project": "hosted:trale",
+   "name": "trale",
+   "added": 15,
+   "waiting": 53,
+   "percent": 82.8,
+   "url": "https://hosted.weblate.org/translate/trale/localizations/sq/?q=state:empty",
+   "at": "2026-12-28T14:13:59.992Z"
+  },
+  {
    "project": "hosted:adventurelog",
    "name": "AdventureLog",
    "added": 50,
