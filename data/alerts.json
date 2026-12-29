@@ -2,6 +2,15 @@
  "version": 1,
  "events": [
   {
+   "project": "hosted:next-player",
+   "name": "Next Player",
+   "added": 5,
+   "waiting": 184,
+   "percent": 70.1,
+   "url": "https://hosted.weblate.org/translate/next-player/android-strings-core/sq/?q=state:empty",
+   "at": "2026-12-29T13:29:38.912Z"
+  },
+  {
    "project": "hosted:trale",
    "name": "trale",
    "added": 15,
