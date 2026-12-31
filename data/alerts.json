@@ -2,6 +2,15 @@
  "version": 1,
  "events": [
   {
+   "project": "hosted:trale",
+   "name": "trale",
+   "added": 11,
+   "waiting": 98,
+   "percent": 69.3,
+   "url": "https://hosted.weblate.org/translate/trale/localizations/sq/?q=state:empty",
+   "at": "2026-12-31T13:04:31.615Z"
+  },
+  {
    "project": "hosted:next-player",
    "name": "Next Player",
    "added": 5,
